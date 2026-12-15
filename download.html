@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download NoteScope for Mac</title>
+  <meta name="description" content="Download NoteScope 0.3 for macOS 14 or later (Apple silicon and Intel). Free.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-512.png" alt="">NoteScope</a>
+    <div class="links">
+      <a href="./#features">Features</a>
+      <a href="./#how">How it works</a>
+      <a href="./#guitar">For guitar</a>
+      <a class="btn small" href="download.html">Download</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="dl-hero">
+    <div class="dl-box">
+      <img src="assets/icon-512.png" alt="NoteScope app icon">
+      <div>
+        <p class="eyebrow">Download</p>
+        <h2 style="margin-bottom:8px">NoteScope 0.3 for Mac</h2>
+        <p style="color:var(--muted);margin:0 0 20px">Free. One app for Apple silicon and Intel Macs.</p>
+        <a class="btn" id="download" href="https://github.com/eccegordo/music-analysis-web/releases/download/v0.3.0/NoteScope-0.3.0-macOS.zip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+          Download NoteScope-0.3.0-macOS.zip
+        </a>
+      </div>
+    </div>
+
+    <div class="facts">
+      <div><b>Version</b>0.3.0 (build 3)</div>
+      <div><b>Size</b>2.1 MB zip</div>
+      <div><b>Requires</b>macOS 14 Sonoma or later</div>
+      <div><b>Runs on</b>Apple silicon and Intel</div>
+    </div>
+    <p class="sha">SHA-256: 9074141ea083c76366407f660e95b801628f7823d18576b6831b4d3544b2211a</p>
+  </section>
+
+  <section style="padding-top:24px">
+    <h2>Install it</h2>
+    <div class="note">
+      <strong>Heads-up: macOS will warn you the first time.</strong> NoteScope isn’t signed with an Apple
+      Developer ID or notarized by Apple yet, so Gatekeeper can’t check who made it. It’s safe to
+      open; macOS just needs you to say so once.
+    </div>
+    <ol class="howto">
+      <li>
+        <strong>Unzip and move it to Applications.</strong>
+        <p>Double-click <code class="inline">NoteScope-0.3.0-macOS.zip</code> in Downloads, then drag <code class="inline">NoteScope</code> into your Applications folder.</p>
+      </li>
+      <li>
+        <strong>Open it once, and dismiss the warning.</strong>
+        <p>Double-click NoteScope. macOS says it can’t verify the app: click <em>Done</em> (not <em>Move to Trash</em>).</p>
+      </li>
+      <li>
+        <strong>Allow it in System Settings.</strong>
+        <p>Open <em>System Settings → Privacy &amp; Security</em>, scroll down to the message about NoteScope, click <em>Open Anyway</em>, and confirm with your password or Touch ID. On macOS 14 Sonoma you can instead Control-click the app in Finder, choose <em>Open</em>, then <em>Open</em> again.</p>
+      </li>
+      <li>
+        <strong>That’s it.</strong>
+        <p>From then on NoteScope opens like any other app. Drag an audio file onto the window, or click <em>+</em>.</p>
+      </li>
+    </ol>
+    <div class="note">
+      <strong>If macOS says the app “is damaged”:</strong> that’s the download quarantine flag, not a
+      real problem. Run this in Terminal once, then open NoteScope again:
+      <pre class="cmd">xattr -dr com.apple.quarantine /Applications/NoteScope.app</pre>
+    </div>
+    <div class="note">
+      <strong>Live mode and the microphone:</strong> the first time you open Live mode, macOS asks whether
+      NoteScope may use the microphone. Allow it to have your playing named as you play. You can change
+      this later in <em>System Settings → Privacy &amp; Security → Microphone</em>. Recordings stay on your
+      Mac, in <em>Music › NoteScope Recordings</em>.
+    </div>
+  </section>
+
+  <section id="sample" style="padding-top:24px">
+    <h2>Try it with a sample</h2>
+    <p class="sub" style="margin-bottom:20px">The riff in the screenshots, synthesized for this site, plus what NoteScope exports from it.</p>
+    <table class="files">
+      <tr><td><a href="assets/demo-riff.wav" download>demo-riff.wav</a> · 21 s guitar-like riff in A minor, 100 BPM</td><td>913 KB</td></tr>
+      <tr><td><a href="assets/demo-riff.musicxml" download>demo-riff.musicxml</a> · sheet music + guitar tab (open in MuseScore, Guitar Pro…)</td><td>MusicXML</td></tr>
+      <tr><td><a href="assets/demo-riff-tab.txt">demo-riff-tab.txt</a> · plain-text guitar tab</td><td>text</td></tr>
+      <tr><td><a href="assets/demo-riff.mid" download>demo-riff.mid</a> · the notes as MIDI</td><td>MIDI</td></tr>
+    </table>
+  </section>
+
+  <section style="padding-top:24px">
+    <h2>What’s new in 0.3</h2>
+    <ul class="ticks">
+      <li><strong>Chord mode</strong> in Live: strum slowly or pick string by string to have the chord named, with a shape to play it and the progression so far.</li>
+      <li><strong>Live mode:</strong> play into the mic for note names, a tuning needle and fretboard positions; record takes of any length.</li>
+      <li><strong>Export</strong> to MusicXML (notation + guitar tab), text tab and MIDI.</li>
+      <li><strong>Piano roll</strong> view of the detected notes, with a keyboard that lights up as notes play.</li>
+      <li><strong>Loop</strong> and <strong>Lock</strong> for practising passages on the piano panel.</li>
+      <li><strong>Beat-count track</strong>, note values and tempo that follows the music; piano playback; app icon.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-512.png" alt="">NoteScope</a>
+    <span class="grow"></span>
+    <a href="./">Home</a>
+    <a href="#sample">Sample audio</a>
+    <span>Made for Mac with Swift, SwiftUI and Accelerate.</span>
+  </div>
+</footer>
+
+</body>
+</html>

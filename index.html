@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NoteScope: see the notes in any melody</title>
+  <meta name="description" content="NoteScope is a free Mac app that finds the notes in a recording, shows how it found them, plays them back on a piano, names the chords you strum, and exports sheet music and guitar tab.">
+  <meta property="og:title" content="NoteScope: see the notes in any melody">
+  <meta property="og:description" content="Find the notes in a recording, learn how they were found, play along, and export notation and guitar tab. Free for macOS.">
+  <meta property="og:image" content="assets/screenshot-overview.jpg">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-512.png" alt="">NoteScope</a>
+    <div class="links">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#guitar">For guitar</a>
+      <a class="btn small" href="download.html">Download</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="icon" src="assets/icon-512.png" alt="NoteScope app icon">
+    <h1>See the <span class="accent">notes</span> in any melody.</h1>
+    <p class="lead">NoteScope listens to a recording, finds every note and its rhythm, and shows you how it worked each one out. Then play it back on a piano, strum along on guitar, and export it as sheet music or tab.</p>
+    <div class="ctas">
+      <a class="btn" href="download.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+        Download for Mac
+      </a>
+      <a class="btn ghost" href="#how">See how it works</a>
+    </div>
+    <div class="meta">Free · macOS 14 Sonoma or later · Apple silicon and Intel</div>
+    <figure class="shot"><img src="assets/screenshot-overview.jpg" alt="NoteScope showing a guitar riff: the notes over a spectrogram, the beat count, and the four-step explanation of the note G3" width="2200" height="1467"></figure>
+    <p class="caption">A 21-second riff: 45 notes found, the key is A minor at ≈100 BPM, and the note under the cursor is explained step by step.</p>
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <p class="eyebrow">Features</p>
+    <h2>From sound to notes, and back to music.</h2>
+    <p class="sub">Drop in an audio file (or play into the mic) and NoteScope takes it apart, out loud and on screen.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="ic">♪</div>
+        <h3>Find the notes</h3>
+        <p>Every note of a melody: its name, start, length, pitch in Hz and how many cents sharp or flat. Shown on a piano roll over the spectrogram, with the key.</p>
+      </div>
+      <div class="card">
+        <div class="ic">①</div>
+        <h3>See how it was found</h3>
+        <p>Click any note to see why it was named: the repeating waveform, the self-similarity dip, the harmonics and the maths from frequency to name.</p>
+      </div>
+      <div class="card">
+        <div class="ic">♩</div>
+        <h3>Rhythm and counting</h3>
+        <p>A beat track under the audio counts “1 e &amp; a”, numbers the bars, follows tempo changes, and gives every note its value: eighth, quarter, dotted…</p>
+      </div>
+      <div class="card">
+        <div class="ic">🎹</div>
+        <h3>Play it on a piano</h3>
+        <p>Hear the notes on a grand piano at full, ¾ or half speed. Loop a passage, or lock the view and tap the notes in your own rhythm while you learn them.</p>
+      </div>
+      <div class="card">
+        <div class="ic">🎸</div>
+        <h3>Live for guitar</h3>
+        <p>Play into the mic and see each note named with a tuning needle and its place on the fretboard. Strum a chord slowly and NoteScope names it.</p>
+      </div>
+      <div class="card">
+        <div class="ic">⇪</div>
+        <h3>Export notation and tab</h3>
+        <p>Save sheet music with a guitar tab staff (MusicXML for MuseScore, Guitar Pro, Sibelius, Finale or Dorico), plain-text tab, or MIDI.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2>Four steps from a wave to a note name.</h2>
+    <p class="sub">NoteScope doesn’t just give an answer. For any moment of the recording it shows the working, so you learn how pitch detection actually works.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Find the repeat</h3><p>A note is a shape that repeats. The time it takes to repeat is its period, T.</p></div>
+      <div class="step"><div class="n">2</div><h3>Self-similarity</h3><p>Slide the wave against itself. The first deep dip (the YIN method) marks the period: f₀ = 1/T.</p></div>
+      <div class="step"><div class="n">3</div><h3>Harmonics</h3><p>The spectrum shows peaks at whole multiples of f₀, confirming the pitch and ruling out octave mistakes.</p></div>
+      <div class="step"><div class="n">4</div><h3>Name the note</h3><p>12 notes per octave from A4 = 440 Hz: n = 69 + 12·log₂(f/440), rounded, with the leftover in cents.</p></div>
+    </div>
+    <figure class="shot" style="margin-top:0"><img src="assets/screenshot-zoom.jpg" alt="Zoomed view of two bars: notes labelled on the piano roll, the beat count below with note values, and the four explainer panels" width="2200" height="1467" loading="lazy"></figure>
+    <p class="caption">Zoomed in on the first two bars: each note on the beat count, with its value (1/8 = eighth note).</p>
+  </div>
+</section>
+
+<section id="guitar">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="eyebrow">Live mode</p>
+        <h2>Play, and it tells you what you played.</h2>
+        <ul class="ticks">
+          <li><strong>Notes:</strong> each note named as you play it, with a tuning needle in cents and every place it sits on the neck.</li>
+          <li><strong>Chords:</strong> strum slowly or pick string by string, and NoteScope names the chord, from C and Am to sus4, maj7 and slash chords, and shows a shape to play it.</li>
+          <li><strong>Record:</strong> press Record and play as long as you like. The take opens with the full analysis, piano and export.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="chord-mock">
+          <div>
+            <div class="name">Am</div>
+            <div class="q">A minor</div>
+            <div class="ok">Clear match</div>
+            <div class="tones"><span>A<small>root</small></span><span>C<small>♭3</small></span><span>E<small>5</small></span></div>
+          </div>
+          <svg width="150" height="180" viewBox="0 0 150 180" aria-label="A minor chord shape x02210">
+            <g fill="none" stroke="#fff" stroke-opacity=".55">
+              <line x1="20" y1="40" x2="130" y2="40" stroke-width="5" stroke-opacity="1"/>
+              <line x1="20" y1="72" x2="130" y2="72"/><line x1="20" y1="104" x2="130" y2="104"/>
+              <line x1="20" y1="136" x2="130" y2="136"/><line x1="20" y1="168" x2="130" y2="168"/>
+              <line x1="20" y1="40" x2="20" y2="168"/><line x1="42" y1="40" x2="42" y2="168"/>
+              <line x1="64" y1="40" x2="64" y2="168"/><line x1="86" y1="40" x2="86" y2="168"/>
+              <line x1="108" y1="40" x2="108" y2="168"/><line x1="130" y1="40" x2="130" y2="168"/>
+            </g>
+            <text x="20" y="28" fill="#ff6b6b" font-size="16" font-weight="700" text-anchor="middle">×</text>
+            <circle cx="42" cy="23" r="6" fill="none" stroke="#fff" stroke-width="1.6"/>
+            <circle cx="130" cy="23" r="6" fill="none" stroke="#fff" stroke-width="1.6"/>
+            <circle cx="108" cy="56" r="10" fill="#ffd940"/><text x="108" y="60" font-size="11" font-weight="800" text-anchor="middle">1</text>
+            <circle cx="64" cy="88" r="10" fill="#ffd940"/><text x="64" y="92" font-size="11" font-weight="800" text-anchor="middle">2</text>
+            <circle cx="86" cy="88" r="10" fill="#ffd940"/><text x="86" y="92" font-size="11" font-weight="800" text-anchor="middle">2</text>
+          </svg>
+        </div>
+        <div class="progression"><span>C</span><span>G</span><span class="now">Am</span><span>F</span></div>
+      </div>
+    </div>
+
+    <div class="split flip">
+      <div>
+        <p class="eyebrow">Export</p>
+        <h2>Sheet music and tab, from a recording.</h2>
+        <p class="sub" style="margin-bottom:0">Notes are snapped to the beat grid and written out in 4/4 with ties across bar lines. For guitar, NoteScope picks strings and frets that keep your hand in one position.</p>
+        <ul class="ticks">
+          <li><strong>MusicXML</strong> with a notation staff and a tab staff</li>
+          <li><strong>Text tab</strong> with note names and the count under each bar</li>
+          <li><strong>MIDI</strong> in the timing you played, for any DAW</li>
+        </ul>
+      </div>
+      <div>
+<pre class="tab"><span class="c">  Bar 1                                            Bar 2</span>
+<span class="n">  A2    C3    D3    E3    G3    E3    D3    C3     A2    A2    C3    D3       E3</span>
+e|------------------------------------------------|------------------------------------------------|
+B|------------------------------------------------|------------------------------------------------|
+G|------------------------0-----------------------|------------------------------------------------|
+D|------------0-----2-----------2-----0-----------|------------------0--------2--------------------|
+A|0-----3-----------------------------------3-----|0-----0-----3-----------------------------------|
+E|------------------------------------------------|------------------------------------------------|
+<span class="c">  1  e  &amp;  a  2  e  &amp;  a  3  e  &amp;  a  4  e  &amp;  a   1  e  &amp;  a  2  e  &amp;  a  3  e  &amp;  a  4  e  &amp;  a</span></pre>
+        <p class="caption">The first two bars of the riff above, as NoteScope exports them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-band">
+      <img src="assets/icon-512.png" alt="" style="width:88px;height:88px;margin:0 auto 14px">
+      <h2>Try it on your own recordings.</h2>
+      <p>Free for Mac. Works with any audio file macOS can open: MP3, M4A, WAV, AIFF…</p>
+      <a class="btn" href="download.html">Download NoteScope 0.3</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-512.png" alt="">NoteScope</a>
+    <span class="grow"></span>
+    <a href="download.html">Download</a>
+    <a href="download.html#sample">Sample audio</a>
+    <span>Made for Mac with Swift, SwiftUI and Accelerate.</span>
+  </div>
+</footer>
+
+</body>
+</html>
